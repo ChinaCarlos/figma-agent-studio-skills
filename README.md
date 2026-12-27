@@ -11,7 +11,28 @@
 
 ## 在 Studio 中使用
 
-官方版本随 Runtime 附带审查后的离线快照，无需把这个仓库再安装为扩展。维护者检出本库后，在 Studio 根目录运行 `pnpm skills:sync ../figma-agent-studio-skills <commit>`，检查差异并运行 `pnpm check`。同步不执行本仓库或上游技能中的指令。用户自己上传的文件和私有扩展不在本库。
+Studio 的 Runtime 随包提供上表 111 项技能。首次使用时直接描述需求即可，无需克隆本仓库或重复添加 GitHub 扩展。进入「设置 → Skills」可独立启停四个库，用「技能匹配测试」查看候选和来源。在对话中展开已读取的技能，核对本轮实际使用的版本。
+
+### 怎样更新
+
+1. 连接 Runtime，进入「设置 → Skills」。四个库共用一次 `main` 提交检查，各自与本机使用的完整 Git SHA 比较。检查成功且全部最新时，界面显示七位短哈希，悬停可查看完整值，更新按钮隐藏。
+2. 有差异时，在弹窗勾选需要的库并点击「更新所选」，也可在开关旁单独更新。选择「暂不更新」后，可通过「查看可用更新」重新打开弹窗。
+3. 新任务使用已安装的版本，运行中的任务保留原版本。检查失败时仍可读取离线技能。检查按仓库提交进行，即使仅修改 README，四个库也可能同时提示更新。
+
+上传的技能和团队私有扩展由用户在本机管理。详细步骤见 [Studio 的 Skills 使用指南](https://github.com/ChinaCarlos/figma-agent-studio/blob/main/docs/skills.md)。
+
+### 维护随包快照
+
+在本仓库执行 `node scripts/check.mjs`，审查改动、许可证并提交。两个仓库位于同一父目录时，在 Studio 根目录执行以下命令。
+
+```bash
+pnpm skills:sync ../figma-agent-studio-skills "$(git -C ../figma-agent-studio-skills rev-parse HEAD)"
+git diff --stat
+pnpm test:skills
+pnpm check
+```
+
+同步读取指定提交中的文件，工作区未提交的改动不会进入快照。核对 `vendor/studio-skills/catalog.json` 的版本与目标提交一致，检查资源差异，再提交 Studio。同步过程不执行技能脚本。
 
 ## 在其他 Agent 中使用
 
