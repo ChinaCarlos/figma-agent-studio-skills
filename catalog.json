@@ -1,0 +1,5519 @@
+{
+  "schema": 1,
+  "origins": {
+    "foundation": {
+      "repository": "https://github.com/ChinaCarlos/designer-skills",
+      "revision": "342dc8053aabf32c290f622ae1470eaf59a8a3e0",
+      "indexedAt": "2026-12-27T18:51:46+08:00"
+    },
+    "studio": {
+      "repository": "https://github.com/ChinaCarlos/figma-agent-studio",
+      "revision": "375ef989395f01a02a22440b101d27d9467e8e48"
+    },
+    "proMax": {
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "revision": "6232af2d96dd32274d7fbbac67c3ae3f3fffc71d",
+      "indexedAt": "2026-12-27T07:07:35Z"
+    },
+    "awesome": {
+      "repository": "https://github.com/bergside/awesome-design-skills",
+      "revision": "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+      "indexedAt": "2026-06-28T10:05:21Z"
+    },
+    "visual": {
+      "repository": "https://github.com/ChinaCarlos/figma-agent-studio",
+      "revision": "375ef989395f01a02a22440b101d27d9467e8e48"
+    }
+  },
+  "skills": [
+    {
+      "name": "component-spec",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/component-spec",
+      "original": "design-systems/skills/component-spec",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "structure",
+          "interaction",
+          "figma"
+        ],
+        "capabilities": [
+          "component-spec",
+          "component",
+          "spec"
+        ],
+        "keywords": [
+          "按钮",
+          "弹窗",
+          "组件",
+          "确认按钮",
+          "button",
+          "dialog",
+          "components"
+        ],
+        "applicable": [
+          "Specify reusable UI components through content slots, layout, states and verified design tokens"
+        ],
+        "unsuitable": [
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "icon-system",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/icon-system",
+      "original": "design-systems/skills/icon-system",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma"
+        ],
+        "capabilities": [
+          "icon-system",
+          "icon",
+          "system"
+        ],
+        "keywords": [
+          "图标",
+          "图形",
+          "pictogram",
+          "icon",
+          "Lucide"
+        ],
+        "applicable": [
+          "Choose and apply a consistent UI icon family, optical sizing and state treatment"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "design-reference-intake",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/design-reference-intake",
+      "original": "prototyping-testing/skills/design-reference-intake",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "plan",
+          "visual"
+        ],
+        "capabilities": [
+          "design-reference-intake",
+          "design",
+          "reference",
+          "intake"
+        ],
+        "keywords": [
+          "品牌规范",
+          "参考稿",
+          "design reference"
+        ],
+        "applicable": [
+          "Read supplied app standards, Figma components and reference screens to identify reusable visual rules and scope-specific exceptions"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "figma-flow-annotations",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/figma-flow-annotations",
+      "original": "prototyping-testing/skills/figma-flow-annotations",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "figma",
+          "interaction"
+        ],
+        "capabilities": [
+          "figma-flow-annotations",
+          "figma",
+          "flow",
+          "annotations"
+        ],
+        "keywords": [
+          "流程箭头",
+          "跳转",
+          "文字标注",
+          "流转",
+          "connector"
+        ],
+        "applicable": [
+          "Add editable, labeled transition arrows when creating or updating a Figma prototype or user flow diagram"
+        ],
+        "unsuitable": [
+          "html-only",
+          "data-only"
+        ],
+        "recommends": [
+          "user-flow-diagram"
+        ]
+      }
+    },
+    {
+      "name": "figma-native-ui",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/figma-native-ui",
+      "original": "prototyping-testing/skills/figma-native-ui",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "figma"
+        ],
+        "capabilities": [
+          "figma-native-ui",
+          "figma",
+          "native"
+        ],
+        "keywords": [
+          "可编辑",
+          "画布",
+          "native",
+          "auto layout"
+        ],
+        "applicable": [
+          "Construct and refine editable Figma UI using the actual connected tool capabilities, typography, layout and targeted property edits"
+        ],
+        "unsuitable": [
+          "html-only",
+          "data-only"
+        ],
+        "recommends": [
+          "component-spec"
+        ]
+      }
+    },
+    {
+      "name": "interactive-html-preview",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/interactive-html-preview",
+      "original": "prototyping-testing/skills/interactive-html-preview",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "preview"
+        ],
+        "capabilities": [
+          "interactive-html-preview",
+          "interactive",
+          "html",
+          "preview"
+        ],
+        "keywords": [
+          "HTML",
+          "H5",
+          "模拟数据",
+          "假数据",
+          "网页预览",
+          "可点击",
+          "mock",
+          "preview"
+        ],
+        "applicable": [
+          "Turn a brief or selected Figma screens into an interactive HTML prototype with mock data"
+        ],
+        "unsuitable": [
+          "figma-only"
+        ]
+      }
+    },
+    {
+      "name": "prototype-strategy",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/prototype-strategy",
+      "original": "prototyping-testing/skills/prototype-strategy",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "plan"
+        ],
+        "capabilities": [
+          "prototype-strategy",
+          "prototype",
+          "strategy"
+        ],
+        "keywords": [
+          "需求梳理",
+          "任务拆解",
+          "fidelity",
+          "scope"
+        ],
+        "applicable": [
+          "Route UI and prototype tasks by fidelity, scope and stage; select only the methods needed for the next design decision"
+        ],
+        "unsuitable": [
+          "data-only"
+        ],
+        "recommends": [
+          "design-reference-intake"
+        ]
+      }
+    },
+    {
+      "name": "user-flow-diagram",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/user-flow-diagram",
+      "original": "prototyping-testing/skills/user-flow-diagram",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "structure",
+          "interaction"
+        ],
+        "capabilities": [
+          "user-flow-diagram",
+          "user",
+          "flow",
+          "diagram"
+        ],
+        "keywords": [
+          "用户流程",
+          "注册流程",
+          "交互问题",
+          "任务路径",
+          "journey"
+        ],
+        "applicable": [
+          "Diagram screen-level paths, decision points, and branch logic"
+        ],
+        "unsuitable": [
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "wireframe-spec",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/wireframe-spec",
+      "original": "prototyping-testing/skills/wireframe-spec",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "structure",
+          "figma"
+        ],
+        "capabilities": [
+          "wireframe-spec",
+          "wireframe",
+          "spec"
+        ],
+        "keywords": [
+          "灰度",
+          "线框",
+          "原型",
+          "wireframe",
+          "低保真"
+        ],
+        "applicable": [
+          "Create a readable grayscale structural prototype with real content, task hierarchy and relevant states"
+        ],
+        "unsuitable": [
+          "color prototype",
+          "high fidelity"
+        ],
+        "recommends": [
+          "layout-grid"
+        ],
+        "conflicts": [
+          "color-system",
+          "ui-art-direction"
+        ]
+      }
+    },
+    {
+      "name": "color-system",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/color-system",
+      "original": "ui-design/skills/color-system",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "review"
+        ],
+        "capabilities": [
+          "color-system",
+          "color",
+          "system"
+        ],
+        "keywords": [
+          "色彩",
+          "配色",
+          "调色板",
+          "palette"
+        ],
+        "applicable": [
+          "Define or repair semantic UI color roles and contrast within an established visual direction"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "layout-grid",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/layout-grid",
+      "original": "ui-design/skills/layout-grid",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "structure"
+        ],
+        "capabilities": [
+          "layout-grid",
+          "layout",
+          "grid"
+        ],
+        "keywords": [
+          "栅格",
+          "间距",
+          "布局",
+          "layout",
+          "spacing",
+          "对齐",
+          "边距"
+        ],
+        "applicable": [
+          "Resolve screen composition, alignment, grouping and density for the current viewport"
+        ],
+        "unsuitable": [
+          "data-only"
+        ],
+        "recommends": [
+          "visual-hierarchy"
+        ]
+      }
+    },
+    {
+      "name": "typography-scale",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/typography-scale",
+      "original": "ui-design/skills/typography-scale",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "review"
+        ],
+        "capabilities": [
+          "typography-scale",
+          "typography",
+          "scale"
+        ],
+        "keywords": [
+          "字号",
+          "字体",
+          "行高",
+          "typography"
+        ],
+        "applicable": [
+          "Choose or repair UI text hierarchy, font support, line height and alignment, including Chinese and mixed-script content"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "ui-art-direction",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/ui-art-direction",
+      "original": "ui-design/skills/ui-art-direction",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "visual"
+        ],
+        "capabilities": [
+          "ui-art-direction",
+          "art",
+          "direction"
+        ],
+        "keywords": [
+          "彩色",
+          "视觉方向",
+          "风格",
+          "visual design"
+        ],
+        "applicable": [
+          "Choose a coherent, product-specific visual direction for a new UI or an explicitly requested redesign"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ],
+        "recommends": [
+          "typography-scale",
+          "color-system"
+        ]
+      }
+    },
+    {
+      "name": "visual-hierarchy",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/visual-hierarchy",
+      "original": "ui-design/skills/visual-hierarchy",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "structure",
+          "visual"
+        ],
+        "capabilities": [
+          "visual-hierarchy",
+          "visual",
+          "hierarchy"
+        ],
+        "keywords": [
+          "信息层级",
+          "内容主次",
+          "hierarchy"
+        ],
+        "applicable": [
+          "Clarify what users notice first, understand next and act on in a screen"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "critique-composition",
+      "group": "foundation",
+      "category": "general",
+      "folder": "builtin/foundation/general/critique-composition",
+      "original": "visual-critique/skills/critique-composition",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "review"
+        ],
+        "capabilities": [
+          "critique-composition",
+          "critique",
+          "composition"
+        ],
+        "keywords": [
+          "评审",
+          "截图",
+          "视觉检查",
+          "composition",
+          "review"
+        ],
+        "applicable": [
+          "Review a rendered screen for composition, hierarchy, typography, assets and visual consistency, then prioritize concrete fixes"
+        ],
+        "unsuitable": [
+          "unrequested local edit"
+        ]
+      }
+    },
+    {
+      "name": "op-html-preview",
+      "group": "foundation",
+      "category": "op",
+      "folder": "builtin/foundation/op/op-html-preview",
+      "original": "prototyping-testing/skills/op-html-preview",
+      "profile": {
+        "platforms": [
+          "admin"
+        ],
+        "stages": [
+          "preview"
+        ],
+        "capabilities": [
+          "op-html-preview",
+          "html",
+          "preview"
+        ],
+        "keywords": [
+          "OP",
+          "后台",
+          "筛选",
+          "表格",
+          "后台预览",
+          "admin",
+          "后台交互"
+        ],
+        "applicable": [
+          "Build and review an OP HTML preview with interactive admin tables, forms, filters and dialogs"
+        ],
+        "unsuitable": [
+          "consumer campaign"
+        ],
+        "recommends": [
+          "interactive-html-preview"
+        ],
+        "fallback": [
+          "interactive-html-preview"
+        ]
+      }
+    },
+    {
+      "name": "op-admin-design",
+      "group": "foundation",
+      "category": "op",
+      "folder": "builtin/foundation/op/op-admin-design",
+      "original": "ui-design/skills/op-admin-design",
+      "profile": {
+        "platforms": [
+          "admin"
+        ],
+        "stages": [
+          "structure",
+          "figma",
+          "review"
+        ],
+        "capabilities": [
+          "op-admin-design",
+          "admin",
+          "design"
+        ],
+        "keywords": [
+          "OP",
+          "后台",
+          "后台原型",
+          "运营后台",
+          "管理系统",
+          "管理台",
+          "admin",
+          "backoffice",
+          "Ant Design"
+        ],
+        "applicable": [
+          "Plan editable Ant Design 6 desktop admin prototypes and review operational flows in Figma"
+        ],
+        "unsuitable": [
+          "consumer campaign"
+        ],
+        "recommends": [
+          "component-spec",
+          "figma-flow-annotations"
+        ]
+      }
+    },
+    {
+      "name": "business-logic-design",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/business-logic-design",
+      "original": "prototyping-testing/skills/business-logic-design",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "interaction"
+        ],
+        "capabilities": [
+          "business-logic-design",
+          "business",
+          "logic",
+          "design"
+        ],
+        "keywords": [
+          "玩法",
+          "业务规则",
+          "交互逻辑",
+          "state",
+          "interaction"
+        ],
+        "applicable": [
+          "Derive custom interaction logic from product rules for a working demo"
+        ],
+        "unsuitable": [
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "campaign-asset-planning",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/campaign-asset-planning",
+      "original": "prototyping-testing/skills/campaign-asset-planning",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "visual"
+        ],
+        "capabilities": [
+          "campaign-asset-planning",
+          "campaign",
+          "asset",
+          "planning"
+        ],
+        "keywords": [
+          "素材规划",
+          "营销活动",
+          "H5",
+          "asset",
+          "planning"
+        ],
+        "applicable": [
+          "Plan a coherent local asset family for a playable H5 campaign"
+        ],
+        "unsuitable": [
+          "non-promotional product",
+          "data-only"
+        ],
+        "match": [
+          "营销活动",
+          "活动页",
+          "双十一",
+          "活动 H5",
+          "周年庆",
+          "音乐节",
+          "抽奖",
+          "campaign",
+          "festival",
+          "promotion",
+          "素材规划"
+        ]
+      }
+    },
+    {
+      "name": "campaign-creative-concept",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/campaign-creative-concept",
+      "original": "prototyping-testing/skills/campaign-creative-concept",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "structure"
+        ],
+        "capabilities": [
+          "campaign-creative-concept",
+          "campaign",
+          "creative",
+          "concept"
+        ],
+        "keywords": [
+          "创意方向",
+          "营销活动",
+          "H5",
+          "creative",
+          "concept",
+          "活动策划",
+          "玩法",
+          "奖励机制",
+          "集章",
+          "营销"
+        ],
+        "applicable": [
+          "Shape a mobile promotional event from the product brief"
+        ],
+        "unsuitable": [
+          "non-promotional product",
+          "data-only"
+        ],
+        "match": [
+          "营销活动",
+          "活动页",
+          "双十一",
+          "活动 H5",
+          "周年庆",
+          "音乐节",
+          "抽奖",
+          "campaign",
+          "festival",
+          "promotion",
+          "创意方向"
+        ]
+      }
+    },
+    {
+      "name": "campaign-h5-art-direction",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/campaign-h5-art-direction",
+      "original": "prototyping-testing/skills/campaign-h5-art-direction",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "visual"
+        ],
+        "capabilities": [
+          "campaign-h5-art-direction",
+          "campaign",
+          "art",
+          "direction"
+        ],
+        "keywords": [
+          "营销活动",
+          "H5活动",
+          "玩法",
+          "活动主视觉",
+          "抽奖",
+          "品牌活动",
+          "活动页",
+          "配图",
+          "互动营销",
+          "插画",
+          "奖励",
+          "art direction",
+          "key visual"
+        ],
+        "applicable": [
+          "Art-direct a playable marketing H5 from a campaign brief or wireframe"
+        ],
+        "unsuitable": [
+          "non-promotional product",
+          "data-only"
+        ],
+        "match": [
+          "活动",
+          "活動",
+          "营销",
+          "抽奖",
+          "节庆",
+          "大促",
+          "集卡",
+          "集签",
+          "周年",
+          "双十一",
+          "campaign",
+          "sweepstakes",
+          "festival",
+          "promotion",
+          "giveaway",
+          "seasonal"
+        ]
+      }
+    },
+    {
+      "name": "campaign-interaction-feel",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/campaign-interaction-feel",
+      "original": "prototyping-testing/skills/campaign-interaction-feel",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "interaction"
+        ],
+        "capabilities": [
+          "campaign-interaction-feel",
+          "campaign",
+          "interaction",
+          "feel"
+        ],
+        "keywords": [
+          "操作反馈",
+          "营销活动",
+          "H5",
+          "interaction",
+          "feel"
+        ],
+        "applicable": [
+          "Design the feedback and state transitions of a promotional H5 action"
+        ],
+        "unsuitable": [
+          "non-promotional product",
+          "data-only"
+        ],
+        "match": [
+          "营销活动",
+          "活动页",
+          "双十一",
+          "活动 H5",
+          "周年庆",
+          "音乐节",
+          "抽奖",
+          "campaign",
+          "festival",
+          "promotion",
+          "操作反馈"
+        ]
+      }
+    },
+    {
+      "name": "campaign-key-visual",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/campaign-key-visual",
+      "original": "prototyping-testing/skills/campaign-key-visual",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "visual"
+        ],
+        "capabilities": [
+          "campaign-key-visual",
+          "campaign",
+          "key",
+          "visual"
+        ],
+        "keywords": [
+          "活动主视觉",
+          "营销活动",
+          "H5",
+          "key",
+          "visual",
+          "主视觉",
+          "主题插画",
+          "海报"
+        ],
+        "applicable": [
+          "Compose a marketing H5 hero with custom display type and a responsive focal object"
+        ],
+        "unsuitable": [
+          "non-promotional product",
+          "data-only"
+        ],
+        "match": [
+          "营销活动",
+          "活动页",
+          "双十一",
+          "活动 H5",
+          "周年庆",
+          "音乐节",
+          "抽奖",
+          "campaign",
+          "festival",
+          "promotion",
+          "活动主视觉"
+        ]
+      }
+    },
+    {
+      "name": "campaign-motion-design",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/campaign-motion-design",
+      "original": "prototyping-testing/skills/campaign-motion-design",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "interaction"
+        ],
+        "capabilities": [
+          "campaign-motion-design",
+          "campaign",
+          "motion",
+          "design"
+        ],
+        "keywords": [
+          "活动动效",
+          "营销活动",
+          "H5",
+          "motion",
+          "design"
+        ],
+        "applicable": [
+          "Choreograph campaign motion and state changes for mobile H5"
+        ],
+        "unsuitable": [
+          "non-promotional product",
+          "data-only"
+        ],
+        "match": [
+          "营销活动",
+          "活动页",
+          "双十一",
+          "活动 H5",
+          "周年庆",
+          "音乐节",
+          "抽奖",
+          "campaign",
+          "festival",
+          "promotion",
+          "活动动效"
+        ]
+      }
+    },
+    {
+      "name": "campaign-visual-review",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/campaign-visual-review",
+      "original": "prototyping-testing/skills/campaign-visual-review",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "review"
+        ],
+        "capabilities": [
+          "campaign-visual-review",
+          "campaign",
+          "visual",
+          "review"
+        ],
+        "keywords": [
+          "营销视觉验收",
+          "营销活动",
+          "H5",
+          "visual",
+          "review"
+        ],
+        "applicable": [
+          "Review a rendered promotional H5 and repair high-impact visual defects"
+        ],
+        "unsuitable": [
+          "non-promotional product",
+          "data-only"
+        ],
+        "match": [
+          "营销活动",
+          "活动页",
+          "双十一",
+          "活动 H5",
+          "周年庆",
+          "音乐节",
+          "抽奖",
+          "campaign",
+          "festival",
+          "promotion",
+          "营销视觉验收"
+        ]
+      }
+    },
+    {
+      "name": "interaction-verification",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/interaction-verification",
+      "original": "prototyping-testing/skills/interaction-verification",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "review"
+        ],
+        "capabilities": [
+          "interaction-verification",
+          "interaction",
+          "verification"
+        ],
+        "keywords": [
+          "验收",
+          "流程自测",
+          "交互测试",
+          "browser",
+          "verify"
+        ],
+        "applicable": [
+          "Verify working web flows by exercising controls and inspecting actual visible changes"
+        ],
+        "unsuitable": [
+          "unrequested local edit"
+        ]
+      }
+    },
+    {
+      "name": "interactive-web-implementation",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/interactive-web-implementation",
+      "original": "prototyping-testing/skills/interactive-web-implementation",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "preview"
+        ],
+        "capabilities": [
+          "interactive-web-implementation",
+          "interactive",
+          "web",
+          "implementation"
+        ],
+        "keywords": [
+          "HTML",
+          "H5",
+          "app",
+          "交互预览",
+          "React",
+          "Tailwind",
+          "TSX"
+        ],
+        "applicable": [
+          "Implement an interactive mobile web app with React TSX, Tailwind, local mock data and custom behavior from prototypes"
+        ],
+        "unsuitable": [
+          "figma-only"
+        ]
+      }
+    },
+    {
+      "name": "mobile-web-art-direction",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/mobile-web-art-direction",
+      "original": "prototyping-testing/skills/mobile-web-art-direction",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "visual"
+        ],
+        "capabilities": [
+          "mobile-web-art-direction",
+          "mobile",
+          "web",
+          "art",
+          "direction"
+        ],
+        "keywords": [
+          "视觉升级",
+          "美化",
+          "活动",
+          "移动端",
+          "H5",
+          "app",
+          "art direction"
+        ],
+        "applicable": [
+          "Art-direct a 375px mobile web implementation from a rough prototype or brand reference"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "mock-data-design",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/mock-data-design",
+      "original": "prototyping-testing/skills/mock-data-design",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "interaction"
+        ],
+        "capabilities": [
+          "mock-data-design",
+          "mock",
+          "data",
+          "design"
+        ],
+        "keywords": [
+          "mock",
+          "模拟数据",
+          "库存",
+          "余额",
+          "重试",
+          "状态",
+          "数量"
+        ],
+        "applicable": [
+          "Design repeatable fictional datasets for an interactive prototype"
+        ],
+        "unsuitable": [
+          "visual-only changes"
+        ]
+      }
+    },
+    {
+      "name": "prototype-to-ui",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/prototype-to-ui",
+      "original": "prototyping-testing/skills/prototype-to-ui",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "structure"
+        ],
+        "capabilities": [
+          "prototype-to-ui",
+          "prototype"
+        ],
+        "keywords": [
+          "原型转UI",
+          "参考原型",
+          "页面映射",
+          "prototype",
+          "H5",
+          "app"
+        ],
+        "applicable": [
+          "Translate wireframes and linked requirements into a mobile page model and a fidelity decision"
+        ],
+        "unsuitable": [
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "visual-quality-review",
+      "group": "foundation",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/visual-quality-review",
+      "original": "prototyping-testing/skills/visual-quality-review",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "review"
+        ],
+        "capabilities": [
+          "visual-quality-review",
+          "visual",
+          "quality",
+          "review"
+        ],
+        "keywords": [
+          "视觉验收",
+          "视觉评审",
+          "H5",
+          "设计图",
+          "visual QA"
+        ],
+        "applicable": [
+          "Review the rendered mobile web UI against a visual brief and prototype semantics"
+        ],
+        "unsuitable": [
+          "unrequested local edit"
+        ]
+      }
+    },
+    {
+      "name": "mobile-app-foundation",
+      "group": "foundation",
+      "category": "app",
+      "folder": "builtin/foundation/app/mobile-app-foundation",
+      "original": "ui-design/skills/mobile-app-foundation",
+      "profile": {
+        "platforms": [
+          "app"
+        ],
+        "stages": [
+          "structure",
+          "visual",
+          "figma"
+        ],
+        "capabilities": [
+          "mobile-app-foundation",
+          "mobile",
+          "app",
+          "foundation"
+        ],
+        "keywords": [
+          "移动端",
+          "手机端",
+          "个人中心",
+          "个人资料",
+          "iOS",
+          "Android"
+        ],
+        "applicable": [
+          "Design everyday mobile app pages, lists, buttons, avatars and light or dark variants using a supplied UI system"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ],
+        "recommends": [
+          "mobile-app-overlays"
+        ]
+      }
+    },
+    {
+      "name": "mobile-app-overlays",
+      "group": "foundation",
+      "category": "app",
+      "folder": "builtin/foundation/app/mobile-app-overlays",
+      "original": "interaction-design/skills/mobile-app-overlays",
+      "profile": {
+        "platforms": [
+          "app"
+        ],
+        "stages": [
+          "interaction",
+          "figma"
+        ],
+        "capabilities": [
+          "mobile-app-overlays",
+          "mobile",
+          "app",
+          "overlays"
+        ],
+        "keywords": [
+          "弹窗",
+          "对话框",
+          "头像弹窗",
+          "弹层",
+          "dialog",
+          "modal"
+        ],
+        "applicable": [
+          "Specify mobile dialogs, bottom sheets, drawers, search pickers and dismissal behavior including 中心弹窗, 底部弹层 and 选择列表"
+        ],
+        "unsuitable": [
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "figma-prototype-documentation",
+      "group": "studio",
+      "category": "general",
+      "folder": "builtin/foundation/general/figma-prototype-documentation",
+      "original": "skills/figma-prototype-documentation",
+      "profile": {
+        "platforms": [
+          "admin",
+          "h5",
+          "app",
+          "web"
+        ],
+        "stages": [
+          "structure",
+          "figma",
+          "review"
+        ],
+        "capabilities": [
+          "figma-prototype-documentation",
+          "figma",
+          "prototype",
+          "documentation"
+        ],
+        "keywords": [
+          "prototype",
+          "documentation",
+          "Figma",
+          "产品需求",
+          "原型图",
+          "备注",
+          "不确定性",
+          "待确认",
+          "注意事项"
+        ],
+        "applicable": [
+          "Write editable product background and requirements above a Figma prototype and review notes below it"
+        ],
+        "unsuitable": [
+          "html-only",
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "h5-campaign-handoff",
+      "group": "studio",
+      "category": "h5",
+      "folder": "builtin/foundation/h5/h5-campaign-handoff",
+      "original": "skills/h5-campaign-handoff",
+      "profile": {
+        "platforms": [
+          "h5",
+          "app"
+        ],
+        "stages": [
+          "visual",
+          "interaction",
+          "preview",
+          "review"
+        ],
+        "capabilities": [
+          "h5-campaign-handoff",
+          "campaign",
+          "handoff"
+        ],
+        "keywords": [
+          "H5",
+          "campaign",
+          "playable demo",
+          "prototype handoff",
+          "营销活动",
+          "活动预览"
+        ],
+        "applicable": [
+          "Turn a marketing H5 prototype into an independently art-directed, playable campaign"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ],
+        "recommends": [
+          "campaign-key-visual",
+          "campaign-interaction-feel",
+          "campaign-visual-review"
+        ]
+      }
+    },
+    {
+      "name": "visual-critique",
+      "group": "visual",
+      "category": "visual",
+      "folder": "builtin/visual/visual-critique",
+      "original": "skills/visual-critique",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "figma",
+          "review"
+        ],
+        "capabilities": [
+          "visual-critique",
+          "visual",
+          "critique"
+        ],
+        "keywords": [
+          "画风一致性验收",
+          "畫風一致性驗收",
+          "H5",
+          "art direction",
+          "视觉检查",
+          "验收"
+        ],
+        "applicable": [
+          "Critique actual prototype screenshots and rendered demos for visual quality and style continuity."
+        ],
+        "unsuitable": [
+          "data-only",
+          "wireframe"
+        ],
+        "visualTags": [
+          "视觉检查",
+          "验收"
+        ]
+      }
+    },
+    {
+      "name": "visual-identity",
+      "group": "visual",
+      "category": "visual",
+      "folder": "builtin/visual/visual-identity",
+      "original": "skills/visual-identity",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "visual-identity",
+          "visual",
+          "identity"
+        ],
+        "keywords": [
+          "画风与色彩系统",
+          "畫風與色彩系統",
+          "H5",
+          "art direction",
+          "品牌",
+          "风格一致"
+        ],
+        "applicable": [
+          "Choose a shared art direction across editable prototypes and live demos"
+        ],
+        "unsuitable": [
+          "data-only",
+          "wireframe"
+        ],
+        "visualTags": [
+          "品牌",
+          "风格一致"
+        ]
+      }
+    },
+    {
+      "name": "visual-illustration",
+      "group": "visual",
+      "category": "visual",
+      "folder": "builtin/visual/visual-illustration",
+      "original": "skills/visual-illustration",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "visual-illustration",
+          "visual",
+          "illustration"
+        ],
+        "keywords": [
+          "场景插画与角色",
+          "場景插畫與角色",
+          "H5",
+          "art direction",
+          "插画",
+          "角色",
+          "手绘",
+          "角色设计"
+        ],
+        "applicable": [
+          "Draw bespoke layered scene art in editable Figma vectors and local SVG for web."
+        ],
+        "unsuitable": [
+          "data-only",
+          "wireframe"
+        ],
+        "visualTags": [
+          "插画",
+          "手绘"
+        ]
+      }
+    },
+    {
+      "name": "visual-materials",
+      "group": "visual",
+      "category": "visual",
+      "folder": "builtin/visual/visual-materials",
+      "original": "skills/visual-materials",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "visual-materials",
+          "visual",
+          "materials"
+        ],
+        "keywords": [
+          "立体质感与光影",
+          "立體質感與光影",
+          "H5",
+          "art direction",
+          "立体",
+          "3D",
+          "质感",
+          "光影",
+          "材质"
+        ],
+        "applicable": [
+          "Model object volume with perspective, coherent lighting and material-specific highlights in 2.5D art."
+        ],
+        "unsuitable": [
+          "data-only",
+          "wireframe"
+        ],
+        "visualTags": [
+          "3D",
+          "质感",
+          "材质"
+        ]
+      }
+    },
+    {
+      "name": "visual-merchandise",
+      "group": "visual",
+      "category": "visual",
+      "folder": "builtin/visual/visual-merchandise",
+      "original": "skills/visual-merchandise",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "visual-merchandise",
+          "visual",
+          "merchandise"
+        ],
+        "keywords": [
+          "商品图与奖励资产",
+          "商品圖與獎勵素材",
+          "H5",
+          "art direction",
+          "商品图",
+          "道具",
+          "奖品",
+          "礼盒",
+          "兑换奖励",
+          "商品"
+        ],
+        "applicable": [
+          "Design a consistent catalog of product art, collectible cards and reward reveals."
+        ],
+        "unsuitable": [
+          "data-only",
+          "wireframe"
+        ],
+        "visualTags": [
+          "商品图",
+          "商品",
+          "奖品"
+        ]
+      }
+    },
+    {
+      "name": "visual-motion",
+      "group": "visual",
+      "category": "visual",
+      "folder": "builtin/visual/visual-motion",
+      "original": "skills/visual-motion",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "interaction",
+          "preview"
+        ],
+        "capabilities": [
+          "visual-motion",
+          "visual",
+          "motion"
+        ],
+        "keywords": [
+          "动效与微交互",
+          "動效與微互動",
+          "H5",
+          "art direction",
+          "动效",
+          "动画",
+          "过渡"
+        ],
+        "applicable": [
+          "Plan motion and implement interruptible, accessible transitions matched to a visual identity."
+        ],
+        "unsuitable": [
+          "data-only",
+          "wireframe"
+        ],
+        "visualTags": [
+          "动效",
+          "动画"
+        ]
+      }
+    },
+    {
+      "name": "visual-play-feedback",
+      "group": "visual",
+      "category": "visual",
+      "folder": "builtin/visual/visual-play-feedback",
+      "original": "skills/visual-play-feedback",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "interaction",
+          "preview"
+        ],
+        "capabilities": [
+          "visual-play-feedback",
+          "visual",
+          "play",
+          "feedback"
+        ],
+        "keywords": [
+          "玩法反馈与奖励表现",
+          "玩法回饋與獎勵呈現",
+          "H5",
+          "art direction",
+          "游戏反馈",
+          "中奖反馈",
+          "反馈",
+          "触感"
+        ],
+        "applicable": [
+          "Make a playable visual loop readable from intent through settlement and return."
+        ],
+        "unsuitable": [
+          "data-only",
+          "wireframe"
+        ],
+        "visualTags": [
+          "反馈",
+          "触感"
+        ]
+      }
+    },
+    {
+      "name": "visual-poster",
+      "group": "visual",
+      "category": "visual",
+      "folder": "builtin/visual/visual-poster",
+      "original": "skills/visual-poster",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "visual-poster",
+          "visual",
+          "poster"
+        ],
+        "keywords": [
+          "平面设计与海报排版",
+          "平面設計與海報排版",
+          "H5",
+          "art direction",
+          "海报",
+          "平面设计",
+          "排版",
+          "KV",
+          "主视觉"
+        ],
+        "applicable": [
+          "Design poster hierarchy and expressive live typography on compact promotional screens."
+        ],
+        "unsuitable": [
+          "data-only",
+          "wireframe"
+        ],
+        "visualTags": [
+          "海报",
+          "KV",
+          "主视觉"
+        ]
+      }
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "group": "proMax",
+      "category": "third-party",
+      "folder": "third-party/ui-ux-pro-max",
+      "original": ".claude/skills/ui-ux-pro-max",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "preview",
+          "review"
+        ],
+        "capabilities": [
+          "ui-ux-pro-max",
+          "pro",
+          "max"
+        ],
+        "keywords": [
+          "UIUX",
+          "配色",
+          "排版",
+          "图标",
+          "可访问性",
+          "accessibility",
+          "typography"
+        ],
+        "applicable": [
+          "UI/UX design intelligence for web, mobile, and desktop"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only"
+        ]
+      }
+    },
+    {
+      "name": "awesome-agentic",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/agentic",
+      "original": "skills/agentic",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "agentic"
+        ],
+        "keywords": [
+          "agentic",
+          "智能体",
+          "智慧代理"
+        ],
+        "applicable": [
+          "Conversational AI-first interface with minimal controls, clear outcomes, and delegated task flows for agentic workflows."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "agentic",
+          "智能体",
+          "智慧代理",
+          "conversational",
+          "ai-first",
+          "interface",
+          "minimal",
+          "controls",
+          "clear",
+          "outcomes",
+          "delegated"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-ant",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/ant",
+      "original": "skills/ant",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "ant"
+        ],
+        "keywords": [
+          "ant",
+          "蚂蚁设计",
+          "螞蟻設計"
+        ],
+        "applicable": [
+          "Structured, enterprise-focused design system emphasizing clarity, consistency, and efficiency for data-dense web applications."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "ant",
+          "蚂蚁设计",
+          "螞蟻設計",
+          "structured",
+          "enterprise-focused",
+          "design",
+          "system",
+          "emphasizing",
+          "clarity",
+          "consistency",
+          "efficiency"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-artistic",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/artistic",
+      "original": "skills/artistic",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "artistic"
+        ],
+        "keywords": [
+          "artistic",
+          "艺术插画",
+          "藝術插畫"
+        ],
+        "applicable": [
+          "High-contrast, expressive style with creative typography and bold color choices for visually striking interfaces."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "artistic",
+          "艺术插画",
+          "藝術插畫",
+          "high-contrast",
+          "expressive",
+          "style",
+          "creative",
+          "typography",
+          "color",
+          "choices",
+          "visually"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-basic",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/basic",
+      "original": "skills/basic",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "basic"
+        ],
+        "keywords": [
+          "basic",
+          "基础简约",
+          "基礎簡約"
+        ],
+        "applicable": [
+          "Print-inspired visual language for books, magazines, and reports with editorial grids and expressive typography."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "basic",
+          "基础简约",
+          "基礎簡約",
+          "print-inspired",
+          "visual",
+          "language",
+          "books",
+          "magazines",
+          "reports",
+          "editorial",
+          "grids"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-bento",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/bento",
+      "original": "skills/bento",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "bento"
+        ],
+        "keywords": [
+          "bento",
+          "便当格",
+          "便當格",
+          "便当",
+          "便當"
+        ],
+        "applicable": [
+          "Modular grid layout with card-like blocks, clear hierarchy, soft spacing, and subtle visual contrast for organized, scannable interfaces."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "bento",
+          "便当格",
+          "便當格",
+          "modular",
+          "layout",
+          "card-like",
+          "blocks",
+          "clear",
+          "hierarchy",
+          "spacing",
+          "subtle"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-bold",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/bold",
+      "original": "skills/bold",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "bold"
+        ],
+        "keywords": [
+          "bold",
+          "大胆醒目",
+          "大膽醒目"
+        ],
+        "applicable": [
+          "Strong visual presence with heavyweight typography, high-contrast colors, and commanding layouts."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "bold",
+          "大胆醒目",
+          "大膽醒目",
+          "strong",
+          "visual",
+          "presence",
+          "heavyweight",
+          "typography",
+          "high-contrast",
+          "colors",
+          "commanding"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-brutalism",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/brutalism",
+      "original": "skills/brutalism",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "brutalism"
+        ],
+        "keywords": [
+          "brutalism",
+          "粗野主义",
+          "粗野主義"
+        ],
+        "applicable": [
+          "Raw, anti-design aesthetic inspired by concrete architecture with unadorned elements, jarring layouts, and functional minimalism."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "brutalism",
+          "粗野主义",
+          "粗野主義",
+          "anti-design",
+          "aesthetic",
+          "inspired",
+          "concrete",
+          "architecture",
+          "unadorned",
+          "elements",
+          "jarring"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-cafe",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/cafe",
+      "original": "skills/cafe",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "cafe"
+        ],
+        "keywords": [
+          "cafe",
+          "咖啡馆",
+          "咖啡館"
+        ],
+        "applicable": [
+          "Cozy cafe-inspired interface with warm tones, soft typography, and clean layouts for a relaxed browsing experience."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "cafe",
+          "咖啡馆",
+          "咖啡館",
+          "cafe-inspired",
+          "interface",
+          "tones",
+          "typography",
+          "clean",
+          "layouts",
+          "relaxed",
+          "browsing"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-claude",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/claude",
+      "original": "skills/claude",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "claude"
+        ],
+        "keywords": [
+          "claude",
+          "克制暖调",
+          "克制暖調"
+        ],
+        "applicable": [
+          "A research-journal aesthetic printed on warm stone — authoritative, editorial, almost achromatic"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "claude",
+          "克制暖调",
+          "克制暖調",
+          "research-journal",
+          "aesthetic",
+          "printed",
+          "stone",
+          "authoritative",
+          "editorial",
+          "almost",
+          "achromatic"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-claymorphism",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/claymorphism",
+      "original": "skills/claymorphism",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "claymorphism"
+        ],
+        "keywords": [
+          "claymorphism",
+          "黏土拟态",
+          "黏土擬態",
+          "粘土",
+          "软陶",
+          "黏土",
+          "clay",
+          "軟陶"
+        ],
+        "applicable": [
+          "Soft, rounded 3D-like shapes mimicking malleable clay with playful, puffy elements and colorful surfaces."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "claymorphism",
+          "黏土拟态",
+          "黏土擬態",
+          "rounded",
+          "d-like",
+          "shapes",
+          "mimicking",
+          "malleable",
+          "playful",
+          "puffy",
+          "elements",
+          "软陶",
+          "黏土",
+          "粘土"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-clean",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/clean",
+      "original": "skills/clean",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "clean"
+        ],
+        "keywords": [
+          "clean",
+          "清爽简洁",
+          "清爽簡潔",
+          "清爽",
+          "干净",
+          "低饱和",
+          "低飽和",
+          "莫兰迪",
+          "muted",
+          "restrained"
+        ],
+        "applicable": [
+          "Simplicity-focused design with ample whitespace, legible typography, and a limited color palette to reduce visual clutter."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "clean",
+          "清爽简洁",
+          "清爽簡潔",
+          "simplicity-focused",
+          "design",
+          "ample",
+          "whitespace",
+          "legible",
+          "typography",
+          "limited",
+          "color"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-codex",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/codex",
+      "original": "skills/codex",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "codex"
+        ],
+        "keywords": [
+          "codex",
+          "开发工具",
+          "開發工具"
+        ],
+        "applicable": [
+          "A radically minimal, blank-canvas interface built as a pure edge-to-edge surface, with almost no color and typography carrying the visual weight"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "codex",
+          "开发工具",
+          "開發工具",
+          "radically",
+          "minimal",
+          "blank-canvas",
+          "interface",
+          "built",
+          "edge-to-edge",
+          "surface",
+          "almost"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-colorful",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/colorful",
+      "original": "skills/colorful",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "colorful"
+        ],
+        "keywords": [
+          "colorful",
+          "多彩缤纷",
+          "多彩繽紛",
+          "多彩",
+          "缤纷",
+          "彩虹"
+        ],
+        "applicable": [
+          "Vibrant, high-contrast palettes and gradients for engaging, memorable, and modern user experiences."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "colorful",
+          "多彩缤纷",
+          "多彩繽紛",
+          "vibrant",
+          "high-contrast",
+          "palettes",
+          "gradients",
+          "engaging",
+          "memorable",
+          "modern",
+          "experiences",
+          "多彩",
+          "缤纷"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-contemporary",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/contemporary",
+      "original": "skills/contemporary",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "contemporary"
+        ],
+        "keywords": [
+          "contemporary",
+          "当代设计",
+          "當代設計"
+        ],
+        "applicable": [
+          "Current-era minimalist design with bento grids, dark mode support, and high-performance accessible layouts."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "contemporary",
+          "当代设计",
+          "當代設計",
+          "current-era",
+          "minimalist",
+          "design",
+          "bento",
+          "grids",
+          "support",
+          "high-performance",
+          "accessible"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-corporate",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/corporate",
+      "original": "skills/corporate",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "corporate"
+        ],
+        "keywords": [
+          "corporate",
+          "商务品牌",
+          "商務品牌"
+        ],
+        "applicable": [
+          "Professional, brand-aligned design with structured grids, minimalist layouts, and consistent enterprise patterns."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "corporate",
+          "商务品牌",
+          "商務品牌",
+          "professional",
+          "brand-aligned",
+          "design",
+          "structured",
+          "grids",
+          "minimalist",
+          "layouts",
+          "consistent"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-cosmic",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/cosmic",
+      "original": "skills/cosmic",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "cosmic"
+        ],
+        "keywords": [
+          "cosmic",
+          "星际宇宙",
+          "星際宇宙",
+          "宇宙",
+          "星空",
+          "星球",
+          "太空"
+        ],
+        "applicable": [
+          "Futuristic sci-fi aesthetic with dark themes, vibrant neon accents, and immersive spatial elements."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "cosmic",
+          "星际宇宙",
+          "星際宇宙",
+          "futuristic",
+          "sci-fi",
+          "aesthetic",
+          "themes",
+          "vibrant",
+          "accents",
+          "immersive",
+          "spatial",
+          "星空",
+          "宇宙"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-creative",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/creative",
+      "original": "skills/creative",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "creative"
+        ],
+        "keywords": [
+          "creative",
+          "创意设计",
+          "創意設計"
+        ],
+        "applicable": [
+          "Playful, character-driven design with expressive typography and bold graphics for landing pages and creative projects."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "creative",
+          "创意设计",
+          "創意設計",
+          "playful",
+          "character-driven",
+          "design",
+          "expressive",
+          "typography",
+          "graphics",
+          "landing",
+          "pages"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-dithered",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/dithered",
+      "original": "skills/dithered",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "dithered"
+        ],
+        "keywords": [
+          "dithered",
+          "抖动像素",
+          "抖動像素"
+        ],
+        "applicable": [
+          "Dot-pattern rendering technique that simulates shades with a limited palette for nostalgic, retro, high-contrast visuals."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "dithered",
+          "抖动像素",
+          "抖動像素",
+          "dot-pattern",
+          "rendering",
+          "technique",
+          "simulates",
+          "shades",
+          "limited",
+          "palette",
+          "nostalgic"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-doodle",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/doodle",
+      "original": "skills/doodle",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "doodle"
+        ],
+        "keywords": [
+          "doodle",
+          "手绘涂鸦",
+          "手繪塗鴉",
+          "手绘",
+          "涂鸦",
+          "笔触",
+          "手繪"
+        ],
+        "applicable": [
+          "Hand-drawn, sketch-like style with doodles, handwritten fonts, and imperfect lines for a playful, informal feel."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "doodle",
+          "手绘涂鸦",
+          "手繪塗鴉",
+          "hand-drawn",
+          "sketch-like",
+          "style",
+          "doodles",
+          "handwritten",
+          "fonts",
+          "imperfect",
+          "lines",
+          "涂鸦",
+          "手绘"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-dramatic",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/dramatic",
+      "original": "skills/dramatic",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "dramatic"
+        ],
+        "keywords": [
+          "dramatic",
+          "戏剧光影",
+          "戲劇光影"
+        ],
+        "applicable": [
+          "High-contrast, theatrical design with bold layouts, immersive visuals, and unconventional compositions that command attention."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "dramatic",
+          "戏剧光影",
+          "戲劇光影",
+          "high-contrast",
+          "theatrical",
+          "design",
+          "layouts",
+          "immersive",
+          "visuals",
+          "unconventional",
+          "compositions"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-editorial",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/editorial",
+      "original": "skills/editorial",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "editorial"
+        ],
+        "keywords": [
+          "editorial",
+          "杂志排版",
+          "雜誌排版",
+          "杂志",
+          "雜誌",
+          "杂志感",
+          "编辑风"
+        ],
+        "applicable": [
+          "Magazine-inspired editorial layout with refined serif typography, structured grids, and elegant reading experiences."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "editorial",
+          "杂志排版",
+          "雜誌排版",
+          "magazine-inspired",
+          "layout",
+          "refined",
+          "serif",
+          "typography",
+          "structured",
+          "grids",
+          "编辑风",
+          "杂志"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-enterprise",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/enterprise",
+      "original": "skills/enterprise",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "enterprise"
+        ],
+        "keywords": [
+          "enterprise",
+          "企业应用",
+          "企業應用"
+        ],
+        "applicable": [
+          "Dark-themed cloud-platform aesthetic with modular grids, glass-like panels, and strong data hierarchy for productivity dashboards."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "enterprise",
+          "企业应用",
+          "企業應用",
+          "dark-themed",
+          "cloud-platform",
+          "aesthetic",
+          "modular",
+          "grids",
+          "glass-like",
+          "panels",
+          "strong"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-expressive",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/expressive",
+      "original": "skills/expressive",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "expressive"
+        ],
+        "keywords": [
+          "expressive",
+          "表现主义",
+          "表現主義"
+        ],
+        "applicable": [
+          "Vibrant, personality-driven design with bold colors, playful graphics, and dynamic layouts that balance creativity with structure."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "expressive",
+          "表现主义",
+          "表現主義",
+          "vibrant",
+          "personality-driven",
+          "design",
+          "colors",
+          "playful",
+          "graphics",
+          "dynamic",
+          "layouts"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-fantasy",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/fantasy",
+      "original": "skills/fantasy",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "fantasy"
+        ],
+        "keywords": [
+          "fantasy",
+          "奇幻世界",
+          "奇幻",
+          "魔幻"
+        ],
+        "applicable": [
+          "Game-inspired fantasy aesthetic with bold, premium visuals, rich color palettes, and immersive thematic elements."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "fantasy",
+          "奇幻世界",
+          "game-inspired",
+          "aesthetic",
+          "premium",
+          "visuals",
+          "color",
+          "palettes",
+          "immersive",
+          "奇幻",
+          "魔幻"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-fiction",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/fiction",
+      "original": "skills/fiction",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "fiction"
+        ],
+        "keywords": [
+          "fiction",
+          "虚构叙事",
+          "虛構敘事"
+        ],
+        "applicable": [
+          "A playful, energetic, cartoonesque interface inspired by friendly children's-book illustrations — warm cream backgrounds, big bold custom display typography, saturated brand color blocks, thick black outlines, generous"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "fiction",
+          "虚构叙事",
+          "虛構敘事",
+          "playful",
+          "energetic",
+          "cartoonesque",
+          "interface",
+          "inspired",
+          "friendly",
+          "children",
+          "s-book"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-flat",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/flat",
+      "original": "skills/flat",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "flat"
+        ],
+        "keywords": [
+          "flat",
+          "扁平设计",
+          "扁平設計",
+          "扁平",
+          "平面"
+        ],
+        "applicable": [
+          "Two-dimensional minimalist style with vibrant colors, clean typography, and no 3D effects for fast, user-friendly interfaces."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "flat",
+          "扁平设计",
+          "扁平設計",
+          "two-dimensional",
+          "minimalist",
+          "style",
+          "vibrant",
+          "colors",
+          "clean",
+          "typography",
+          "effects"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-friendly",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/friendly",
+      "original": "skills/friendly",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "friendly"
+        ],
+        "keywords": [
+          "friendly",
+          "亲和柔和",
+          "親和柔和",
+          "可爱",
+          "亲和",
+          "可愛",
+          "柔和",
+          "童趣"
+        ],
+        "applicable": [
+          "Approachable, intuitive design with rounded elements, ample whitespace, and soft pastel color palettes."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "friendly",
+          "亲和柔和",
+          "親和柔和",
+          "approachable",
+          "intuitive",
+          "design",
+          "rounded",
+          "elements",
+          "ample",
+          "whitespace",
+          "pastel",
+          "童趣",
+          "可爱"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-futuristic",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/futuristic",
+      "original": "skills/futuristic",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "futuristic"
+        ],
+        "keywords": [
+          "futuristic",
+          "未来科技",
+          "未來科技"
+        ],
+        "applicable": [
+          "Forward-looking design with tech-inspired typography, modern layouts, and a sleek, innovation-driven aesthetic."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "futuristic",
+          "未来科技",
+          "未來科技",
+          "forward-looking",
+          "design",
+          "tech-inspired",
+          "typography",
+          "modern",
+          "layouts",
+          "sleek",
+          "innovation-driven"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-geometric",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/geometric",
+      "original": "skills/geometric",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "geometric"
+        ],
+        "keywords": [
+          "geometric",
+          "几何构成",
+          "幾何構成"
+        ],
+        "applicable": [
+          "Geometric, structured design with clean typography, neutral colors, precise shapes, and intuitive layouts that stay out of the way."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "geometric",
+          "几何构成",
+          "幾何構成",
+          "geometric",
+          "structured",
+          "design",
+          "clean",
+          "typography",
+          "neutral",
+          "colors",
+          "precise"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-glassmorphism",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/glassmorphism",
+      "original": "skills/glassmorphism",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "glassmorphism"
+        ],
+        "keywords": [
+          "glassmorphism",
+          "玻璃拟态",
+          "玻璃擬態",
+          "玻璃",
+          "玻璃质感",
+          "frosted",
+          "glass",
+          "毛玻璃",
+          "磨砂"
+        ],
+        "applicable": [
+          "Frosted glass effect with translucent layers, subtle blur, and luminous borders for depth and modern elegance."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "glassmorphism",
+          "玻璃拟态",
+          "玻璃擬態",
+          "frosted",
+          "glass",
+          "effect",
+          "translucent",
+          "layers",
+          "subtle",
+          "luminous",
+          "borders",
+          "毛玻璃",
+          "磨砂"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-gradient",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/gradient",
+      "original": "skills/gradient",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "gradient"
+        ],
+        "keywords": [
+          "gradient",
+          "渐变色彩",
+          "漸層色彩",
+          "渐变",
+          "漸層"
+        ],
+        "applicable": [
+          "Smooth color transitions and gradient-rich surfaces for modern, playful interfaces with visual depth."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "gradient",
+          "渐变色彩",
+          "漸層色彩",
+          "smooth",
+          "color",
+          "transitions",
+          "gradient-rich",
+          "surfaces",
+          "modern",
+          "playful",
+          "interfaces",
+          "渐变"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-immersive",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/immersive",
+      "original": "skills/immersive",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "immersive"
+        ],
+        "keywords": [
+          "immersive",
+          "沉浸场景",
+          "沉浸場景",
+          "沉浸",
+          "沉浸式",
+          "纵深",
+          "空间纵深"
+        ],
+        "applicable": [
+          "An immersive, interactive, exhibit-style interface that blends storytelling, animation, and gamified elements to create a playful, experience-driven journey"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "immersive",
+          "沉浸场景",
+          "沉浸場景",
+          "interactive",
+          "exhibit-style",
+          "interface",
+          "blends",
+          "storytelling",
+          "animation",
+          "gamified",
+          "沉浸式",
+          "空间纵深"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-impeccable",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/impeccable",
+      "original": "skills/impeccable",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "impeccable"
+        ],
+        "keywords": [
+          "impeccable",
+          "精致细节",
+          "精緻細節"
+        ],
+        "applicable": [
+          "A modern, graphic, editorial-poster aesthetic — warm and confident — built on alternating cream and burnt orange sections, an amber brand color."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "impeccable",
+          "精致细节",
+          "精緻細節",
+          "modern",
+          "graphic",
+          "editorial-poster",
+          "aesthetic",
+          "confident",
+          "built",
+          "alternating",
+          "cream"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-levels",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/levels",
+      "original": "skills/levels",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "levels"
+        ],
+        "keywords": [
+          "levels",
+          "独立产品",
+          "獨立產品"
+        ],
+        "applicable": [
+          "Conversion-focused design that removes friction and guides users toward action through clarity, trust, and speed."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "levels",
+          "独立产品",
+          "獨立產品",
+          "conversion-focused",
+          "design",
+          "removes",
+          "friction",
+          "guides",
+          "users",
+          "toward",
+          "action"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-lingo",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/lingo",
+      "original": "skills/lingo",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "lingo"
+        ],
+        "keywords": [
+          "lingo",
+          "语言学习",
+          "語言學習"
+        ],
+        "applicable": [
+          "Playful, minimal design with bright colors, rounded shapes, tactile 3D borders, and friendly illustrations for approachable interfaces."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "lingo",
+          "语言学习",
+          "語言學習",
+          "playful",
+          "minimal",
+          "design",
+          "bright",
+          "colors",
+          "rounded",
+          "shapes",
+          "tactile"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-material",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/material",
+      "original": "skills/material",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "material"
+        ],
+        "keywords": [
+          "material",
+          "材质设计",
+          "材質設計"
+        ],
+        "applicable": [
+          "Google's Material Design with layered surfaces, dynamic theming, built-in motion, and responsive cross-platform patterns."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "material",
+          "材质设计",
+          "材質設計",
+          "google",
+          "material",
+          "design",
+          "layered",
+          "surfaces",
+          "dynamic",
+          "theming",
+          "built-in"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-matrix",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/matrix",
+      "original": "skills/matrix",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "matrix"
+        ],
+        "keywords": [
+          "matrix",
+          "数字矩阵",
+          "數位矩陣"
+        ],
+        "applicable": [
+          "A cyber-slick, dark-only Matrix-inspired interface defined by minimalist fashion, high-tech digital elements"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "matrix",
+          "数字矩阵",
+          "數位矩陣",
+          "cyber-slick",
+          "dark-only",
+          "matrix-inspired",
+          "interface",
+          "defined",
+          "minimalist",
+          "fashion",
+          "high-tech"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-minimal",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/minimal",
+      "original": "skills/minimal",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "minimal"
+        ],
+        "keywords": [
+          "minimal",
+          "极简主义",
+          "極簡主義",
+          "极简",
+          "简约",
+          "留白",
+          "日系",
+          "克制",
+          "简洁",
+          "極簡",
+          "ミニマル",
+          "minimaliste",
+          "минимализм",
+          "minimalism",
+          "restrained",
+          "whitespace",
+          "日系极简",
+          "minimalist"
+        ],
+        "applicable": [
+          "Stripped-back design emphasizing whitespace, clean typography, and restrained color for maximum clarity and focus."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "minimal",
+          "极简主义",
+          "極簡主義",
+          "stripped-back",
+          "design",
+          "emphasizing",
+          "whitespace",
+          "clean",
+          "typography",
+          "restrained",
+          "color",
+          "日系极简",
+          "留白",
+          "简约",
+          "克制",
+          "简洁",
+          "minimalist"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-modern",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/modern",
+      "original": "skills/modern",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "modern"
+        ],
+        "keywords": [
+          "modern",
+          "现代简约",
+          "現代簡約",
+          "现代",
+          "現代",
+          "当代"
+        ],
+        "applicable": [
+          "Contemporary editorial style with serif typography, minimal palettes, and clean layouts for polished digital products."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "modern",
+          "现代简约",
+          "現代簡約",
+          "contemporary",
+          "editorial",
+          "style",
+          "serif",
+          "typography",
+          "minimal",
+          "palettes",
+          "clean"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-mono",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/mono",
+      "original": "skills/mono",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "mono"
+        ],
+        "keywords": [
+          "mono",
+          "单色设计",
+          "單色設計",
+          "单色",
+          "黑白"
+        ],
+        "applicable": [
+          "Monospace-driven, matrix-inspired design with high-contrast elements, compact density, and a hacker-chic aesthetic."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "mono",
+          "单色设计",
+          "單色設計",
+          "monospace-driven",
+          "matrix-inspired",
+          "design",
+          "high-contrast",
+          "elements",
+          "compact",
+          "density",
+          "hacker-chic",
+          "单色",
+          "黑白"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-neobrutalism",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/neobrutalism",
+      "original": "skills/neobrutalism",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "neobrutalism"
+        ],
+        "keywords": [
+          "neobrutalism",
+          "新粗野主义",
+          "新粗野主義"
+        ],
+        "applicable": [
+          "Modern take on brutalism with bold borders, vivid accent colors, and raw, high-contrast layouts on warm surfaces."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "neobrutalism",
+          "新粗野主义",
+          "新粗野主義",
+          "modern",
+          "brutalism",
+          "borders",
+          "vivid",
+          "accent",
+          "colors",
+          "high-contrast",
+          "layouts"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-neon",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/neon",
+      "original": "skills/neon",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "neon"
+        ],
+        "keywords": [
+          "neon",
+          "霓虹灯光",
+          "霓虹燈光",
+          "霓虹",
+          "赛博",
+          "霓虹灯",
+          "荧光",
+          "霓虹燈",
+          "cyberpunk",
+          "ネオン",
+          "néon",
+          "неон"
+        ],
+        "applicable": [
+          "Electric neon glow effects with high-contrast color pairings for bold, attention-grabbing interfaces."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "neon",
+          "霓虹灯光",
+          "霓虹燈光",
+          "electric",
+          "effects",
+          "high-contrast",
+          "color",
+          "pairings",
+          "attention-grabbing",
+          "interfaces",
+          "赛博",
+          "霓虹",
+          "cyberpunk"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-neumorphism",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/neumorphism",
+      "original": "skills/neumorphism",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "neumorphism"
+        ],
+        "keywords": [
+          "neumorphism",
+          "新拟态",
+          "新擬態"
+        ],
+        "applicable": [
+          "Soft, extruded UI elements with inner and outer shadows on monochromatic surfaces for a tactile, embedded look."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "neumorphism",
+          "新拟态",
+          "新擬態",
+          "extruded",
+          "elements",
+          "inner",
+          "outer",
+          "shadows",
+          "monochromatic",
+          "surfaces",
+          "tactile"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-pacman",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/pacman",
+      "original": "skills/pacman",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "pacman"
+        ],
+        "keywords": [
+          "pacman",
+          "复古街机",
+          "復古街機"
+        ],
+        "applicable": [
+          "Retro arcade-inspired design with pixel fonts, dotted borders, playful high-contrast colors, and 8-bit game aesthetics."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "pacman",
+          "复古街机",
+          "復古街機",
+          "retro",
+          "arcade-inspired",
+          "design",
+          "pixel",
+          "fonts",
+          "dotted",
+          "borders",
+          "playful"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-paper",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/paper",
+      "original": "skills/paper",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "paper"
+        ],
+        "keywords": [
+          "paper",
+          "纸张质感",
+          "紙張質感",
+          "纸质",
+          "紙質",
+          "紙張",
+          "纸张",
+          "票根",
+          "印刷",
+          "剪纸",
+          "拼贴",
+          "collage",
+          "tactile"
+        ],
+        "applicable": [
+          "Paper-textured, print-inspired design with minimal colors, clean serif/sans typography, and tactile surface qualities."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "paper",
+          "纸张质感",
+          "紙張質感",
+          "paper-textured",
+          "print-inspired",
+          "design",
+          "minimal",
+          "colors",
+          "clean",
+          "serif",
+          "typography",
+          "纸质",
+          "剪纸",
+          "纸张"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-perspective",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/perspective",
+      "original": "skills/perspective",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "perspective"
+        ],
+        "keywords": [
+          "perspective",
+          "空间透视",
+          "空間透視"
+        ],
+        "applicable": [
+          "Spatial depth design with isometric views, vanishing points, and layered elements that guide attention through 3D-like realism."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "perspective",
+          "空间透视",
+          "空間透視",
+          "spatial",
+          "depth",
+          "design",
+          "isometric",
+          "views",
+          "vanishing",
+          "points",
+          "layered"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-power",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/power",
+      "original": "skills/power",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "power"
+        ],
+        "keywords": [
+          "power",
+          "强烈力量",
+          "強烈力量"
+        ],
+        "applicable": [
+          "High-end dark aesthetic with bold headings, monochromatic palette, and premium feel for premium brand experiences."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "power",
+          "强烈力量",
+          "強烈力量",
+          "high-end",
+          "aesthetic",
+          "headings",
+          "monochromatic",
+          "palette",
+          "premium",
+          "premium",
+          "brand"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-premium",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/premium",
+      "original": "skills/premium",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "premium"
+        ],
+        "keywords": [
+          "premium",
+          "高级质感",
+          "高級質感",
+          "高端",
+          "高级",
+          "奢华",
+          "质感",
+          "高级感"
+        ],
+        "applicable": [
+          "Apple-inspired premium aesthetic with precise spacing, modern typography, and a refined, polished visual language."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "premium",
+          "高级质感",
+          "高級質感",
+          "apple-inspired",
+          "aesthetic",
+          "precise",
+          "spacing",
+          "modern",
+          "typography",
+          "refined",
+          "奢华",
+          "高级感"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-professional",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/professional",
+      "original": "skills/professional",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "professional"
+        ],
+        "keywords": [
+          "professional",
+          "专业界面",
+          "專業介面"
+        ],
+        "applicable": [
+          "Polished, business-ready design with modern typography, structured layouts, and a trustworthy visual identity."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "professional",
+          "专业界面",
+          "專業介面",
+          "polished",
+          "business-ready",
+          "design",
+          "modern",
+          "typography",
+          "structured",
+          "layouts",
+          "trustworthy"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-pulse",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/pulse",
+      "original": "skills/pulse",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "pulse"
+        ],
+        "keywords": [
+          "pulse",
+          "节奏动感",
+          "節奏動感"
+        ],
+        "applicable": [
+          "Dynamic, vibrant style with thick borders, geometric shapes, high-contrast colors, and expressive typography conveying motion and vitality."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "pulse",
+          "节奏动感",
+          "節奏動感",
+          "dynamic",
+          "vibrant",
+          "style",
+          "thick",
+          "borders",
+          "geometric",
+          "shapes",
+          "high-contrast"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-refined",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/refined",
+      "original": "skills/refined",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "refined"
+        ],
+        "keywords": [
+          "refined",
+          "精细优雅",
+          "精細優雅",
+          "低饱和",
+          "莫兰迪",
+          "柔和",
+          "muted"
+        ],
+        "applicable": [
+          "Carefully curated, modern minimal style with elegant serif typography and understated, sophisticated palettes."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "refined",
+          "精细优雅",
+          "精細優雅",
+          "carefully",
+          "curated",
+          "modern",
+          "minimal",
+          "style",
+          "elegant",
+          "serif",
+          "typography",
+          "低饱和",
+          "莫兰迪",
+          "柔和",
+          "muted"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-retro",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/retro",
+      "original": "skills/retro",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "retro"
+        ],
+        "keywords": [
+          "retro",
+          "复古风格",
+          "復古風格",
+          "复古",
+          "復古",
+          "怀旧",
+          "票根",
+          "レトロ",
+          "rétro",
+          "ретро",
+          "nostalgic"
+        ],
+        "applicable": [
+          "Throwback design with vintage-inspired typography, high-contrast retro palettes, and nostalgic visual elements."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "retro",
+          "复古风格",
+          "復古風格",
+          "throwback",
+          "design",
+          "vintage-inspired",
+          "typography",
+          "high-contrast",
+          "palettes",
+          "nostalgic",
+          "怀旧",
+          "复古",
+          "票根"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-riso",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/riso",
+      "original": "skills/riso",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "riso"
+        ],
+        "keywords": [
+          "riso",
+          "孔版印刷"
+        ],
+        "applicable": [
+          "A playful, joyful, two-color risograph print aesthetic built on a single warm off-white paper surface running through every section"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "riso",
+          "孔版印刷",
+          "孔版印刷",
+          "playful",
+          "joyful",
+          "two-color",
+          "risograph",
+          "print",
+          "aesthetic",
+          "built",
+          "single"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-roku",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/roku",
+      "original": "skills/roku",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "roku"
+        ],
+        "keywords": [
+          "roku",
+          "影音界面",
+          "影音介面"
+        ],
+        "applicable": [
+          "App dashboard with purple-themed aesthetic, top-bar navigation, card-based layouts, and developer-first workflows."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "roku",
+          "影音界面",
+          "影音介面",
+          "dashboard",
+          "purple-themed",
+          "aesthetic",
+          "top-bar",
+          "navigation",
+          "card-based",
+          "layouts",
+          "developer-first"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-sega",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/sega",
+      "original": "skills/sega",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "sega"
+        ],
+        "keywords": [
+          "sega",
+          "街机游戏",
+          "街機遊戲"
+        ],
+        "applicable": [
+          "A playful, arcade-inspired interface for games — built on the VT323 pixel typeface, hard-edged 0px corners, chunky pill buttons that physically press into solid offset blocks"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "sega",
+          "街机游戏",
+          "街機遊戲",
+          "playful",
+          "arcade-inspired",
+          "interface",
+          "games",
+          "built",
+          "pixel",
+          "typeface",
+          "hard-edged"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-shadcn",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/shadcn",
+      "original": "skills/shadcn",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "shadcn"
+        ],
+        "keywords": [
+          "shadcn",
+          "组件界面",
+          "元件介面"
+        ],
+        "applicable": [
+          "Shadcn/ui-inspired design with minimal, clean components, monochrome palette, and utility-first patterns."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "shadcn",
+          "组件界面",
+          "元件介面",
+          "shadcn",
+          "ui-inspired",
+          "design",
+          "minimal",
+          "clean",
+          "components",
+          "monochrome",
+          "palette"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-sketch",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/sketch",
+      "original": "skills/sketch",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "sketch"
+        ],
+        "keywords": [
+          "sketch",
+          "手绘草图",
+          "手繪草圖"
+        ],
+        "applicable": [
+          "A friendly, hand-drawn sketch interface inspired by pencil illustrations on warm cream paper"
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "sketch",
+          "手绘草图",
+          "手繪草圖",
+          "friendly",
+          "hand-drawn",
+          "sketch",
+          "interface",
+          "inspired",
+          "pencil",
+          "illustrations",
+          "cream"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-skeumorphism",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/skeumorphism",
+      "original": "skills/skeumorphism",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "skeumorphism"
+        ],
+        "keywords": [
+          "skeumorphism",
+          "写实拟物",
+          "寫實擬物",
+          "拟物",
+          "擬物"
+        ],
+        "applicable": [
+          "Real-world mimicry with textured surfaces, 3D effects, and familiar physical metaphors for intuitive digital interfaces."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "skeumorphism",
+          "写实拟物",
+          "寫實擬物",
+          "real-world",
+          "mimicry",
+          "textured",
+          "surfaces",
+          "effects",
+          "familiar",
+          "physical",
+          "metaphors"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-sleek",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/sleek",
+      "original": "skills/sleek",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "sleek"
+        ],
+        "keywords": [
+          "sleek",
+          "流畅利落",
+          "流暢俐落"
+        ],
+        "applicable": [
+          "Modern minimalist aesthetic with clean lines, intentional color palette, subtle interactions, and consistent spacing."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "sleek",
+          "流畅利落",
+          "流暢俐落",
+          "modern",
+          "minimalist",
+          "aesthetic",
+          "clean",
+          "lines",
+          "intentional",
+          "color",
+          "palette"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-spacious",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/spacious",
+      "original": "skills/spacious",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "spacious"
+        ],
+        "keywords": [
+          "spacious",
+          "大幅留白"
+        ],
+        "applicable": [
+          "Generous whitespace, consistent padding, and grid-based layouts for clean, readable, and breathing interfaces."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "spacious",
+          "大幅留白",
+          "大幅留白",
+          "generous",
+          "whitespace",
+          "consistent",
+          "padding",
+          "grid-based",
+          "layouts",
+          "clean",
+          "readable"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-square",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/square",
+      "original": "skills/square",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "square"
+        ],
+        "keywords": [
+          "square",
+          "方形布局",
+          "方形佈局"
+        ],
+        "applicable": [
+          "Graceful, refined aesthetic with delicate typography, minimal palettes, and polished layouts that exude sophistication."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "square",
+          "方形布局",
+          "方形佈局",
+          "graceful",
+          "refined",
+          "aesthetic",
+          "delicate",
+          "typography",
+          "minimal",
+          "palettes",
+          "polished"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-stitch",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/stitch",
+      "original": "skills/stitch",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "stitch"
+        ],
+        "keywords": [
+          "stitch",
+          "界面设计",
+          "介面設計"
+        ],
+        "applicable": [
+          "Clean, high-contrast enterprise design for data-driven workflows with intuitive drag-and-drop patterns and structured layouts."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "stitch",
+          "界面设计",
+          "介面設計",
+          "clean",
+          "high-contrast",
+          "enterprise",
+          "design",
+          "data-driven",
+          "workflows",
+          "intuitive",
+          "drag-and-drop"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-storytelling",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/storytelling",
+      "original": "skills/storytelling",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "storytelling"
+        ],
+        "keywords": [
+          "storytelling",
+          "叙事设计",
+          "敘事設計"
+        ],
+        "applicable": [
+          "Narrative-driven design using visuals, copy, and interaction to guide users through engaging, emotionally resonant journeys."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "storytelling",
+          "叙事设计",
+          "敘事設計",
+          "narrative-driven",
+          "design",
+          "using",
+          "visuals",
+          "interaction",
+          "guide",
+          "users",
+          "through"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-terracotta",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/terracotta",
+      "original": "skills/terracotta",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "terracotta"
+        ],
+        "keywords": [
+          "terracotta",
+          "赤陶暖色",
+          "赤陶",
+          "暖色",
+          "泥土"
+        ],
+        "applicable": [
+          "A sun-baked, clay-toned editorial interface built on warm cream surfaces, ink-brown headlines set in a display serif, and a single terracotta accent."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "terracotta",
+          "赤陶暖色",
+          "赤陶暖色",
+          "sun-baked",
+          "clay-toned",
+          "editorial",
+          "interface",
+          "built",
+          "cream",
+          "surfaces",
+          "ink-brown"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-tetris",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/tetris",
+      "original": "skills/tetris",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "tetris"
+        ],
+        "keywords": [
+          "tetris",
+          "拼块游戏",
+          "拼塊遊戲"
+        ],
+        "applicable": [
+          "Classic block-game inspired design with playful colors, bold display fonts, and compact, high-energy layouts."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "tetris",
+          "拼块游戏",
+          "拼塊遊戲",
+          "classic",
+          "block-game",
+          "inspired",
+          "design",
+          "playful",
+          "colors",
+          "display",
+          "fonts"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-vibrant",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/vibrant",
+      "original": "skills/vibrant",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "vibrant"
+        ],
+        "keywords": [
+          "vibrant",
+          "鲜艳活力",
+          "鮮豔活力",
+          "活力",
+          "鲜艳",
+          "高饱和",
+          "明快"
+        ],
+        "applicable": [
+          "Lively, colorful design with bold playful typography, warm accents, and dynamic visual energy."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "vibrant",
+          "鲜艳活力",
+          "鮮豔活力",
+          "lively",
+          "colorful",
+          "design",
+          "playful",
+          "typography",
+          "accents",
+          "dynamic",
+          "visual",
+          "鲜艳",
+          "活力",
+          "高饱和"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    },
+    {
+      "name": "awesome-vintage",
+      "group": "awesome",
+      "category": "third-party",
+      "folder": "third-party/awesome-design-skills/vintage",
+      "original": "skills/vintage",
+      "profile": {
+        "platforms": [
+          "app",
+          "h5",
+          "web"
+        ],
+        "stages": [
+          "visual",
+          "figma",
+          "preview"
+        ],
+        "capabilities": [
+          "art-direction",
+          "vintage"
+        ],
+        "keywords": [
+          "vintage",
+          "怀旧印刷",
+          "懷舊印刷",
+          "古典",
+          "老照片",
+          "老式",
+          "怀旧",
+          "复古印刷"
+        ],
+        "applicable": [
+          "1950s-1990s nostalgia with skeuomorphic touches, grainy textures, retro color palettes, and pixel-style typography."
+        ],
+        "unsuitable": [
+          "wireframe",
+          "data-only",
+          "admin"
+        ],
+        "visualTags": [
+          "vintage",
+          "怀旧印刷",
+          "懷舊印刷",
+          "nostalgia",
+          "skeuomorphic",
+          "touches",
+          "grainy",
+          "textures",
+          "retro",
+          "color",
+          "palettes",
+          "怀旧",
+          "复古印刷"
+        ],
+        "recommends": [
+          "visual-identity"
+        ]
+      }
+    }
+  ]
+}
